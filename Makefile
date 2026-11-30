@@ -12,3 +12,7 @@ output/figure1.png: output/table1.rds scripts/03_figure.R
 
 report.html: report.Rmd output/brfss_clean.rds output/table1.rds output/figure1.png
 	Rscript -e 'rmarkdown::render("report.Rmd")'
+
+.PHONY: install
+install:
+	Rscript -e 'renv::restore(prompt = FALSE)'

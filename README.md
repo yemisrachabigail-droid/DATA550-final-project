@@ -29,3 +29,26 @@ The report includes an introduction, data cleaning description, summary table, f
 CDC Behavioral Risk Factor Surveillance System (BRFSS), 2024.
 
 The included dataset contains the two variables needed for this analysis: EXERANY2 and GENHLTH.
+
+## Reproducing the Package Environment
+ 
+This project uses renv to manage R package dependencies. 
+The renv.lock file records the package versions used to create the report.
+ 
+To restore the package environment, open the terminal in the project directory and run:
+ 
+```bash
+make install
+```
+ 
+Alternatively, run the following command in the R console:
+ 
+```r
+renv::restore()
+```
+ 
+After restoring the packages, generate the final report by running:
+ 
+```bash
+make
+```
